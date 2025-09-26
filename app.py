@@ -10,7 +10,7 @@ import numpy as np
 
 # Load models
 embed_model = SentenceTransformer("BAAI/bge-large-en")
-llm = ChatOpenAI(openai_api_key='', model_name="o3", temperature=0.7)
+llm = ChatOpenAI(model_name="o3", temperature=0.7)
 
 # Globals
 texts = []
